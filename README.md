@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="mailto:devvvpandey20@gmail.com"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Dev Pandey"></a>
-  <a href="https://www.linkedin.com/in/devvvpandey/"><img src="https://img.shields.io/badge/LinkedIn-Dev%20Pandey-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Dev Pandey on LinkedIn"></a>
+  <a href="https://www.linkedin.com/in/bkbtb/"><img src="https://img.shields.io/badge/LinkedIn-Dev%20Pandey-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Dev Pandey on LinkedIn"></a>
   <a href="https://github.com/comrade-era"><img src="https://img.shields.io/badge/GitHub-comrade--era-181717?style=for-the-badge&logo=github&logoColor=white" alt="Dev Pandey on GitHub"></a>
 </p>
 
